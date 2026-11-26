@@ -1,0 +1,319 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Login Page */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h1 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #334155;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Buttons */
+
+button {
+  padding: 13px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-card button {
+  width: 100%;
+}
+
+/* Dashboard */
+
+.dashboard-container {
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  background: #1e3a8a;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.dashboard-header h1 {
+  font-size: 23px;
+}
+
+.dashboard-header button {
+  background: #ef4444;
+}
+
+.dashboard-header button:hover {
+  background: #dc2626;
+}
+
+.dashboard-content {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #64748b;
+}
+
+/* Employee Profile and Dashboard Cards */
+
+.employee-card,
+.camera-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: 25px;
+}
+
+.employee-card h3,
+.camera-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.employee-card p {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Monthly Report */
+
+.employee-card input[type="month"] {
+  padding: 10px 12px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #1e293b;
+  background: white;
+}
+
+.attendance-summary {
+  margin-top: 16px;
+  line-height: 1.8;
+}
+
+.attendance-summary p {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Attendance History Table */
+
+.attendance-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 16px;
+  border-radius: 10px;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  background: white;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.attendance-table th {
+  background: #f1f5f9;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.attendance-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.attendance-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Camera */
+
+.camera-card {
+  text-align: center;
+}
+
+.camera-screen {
+  width: 100%;
+  max-width: 550px;
+  height: 320px;
+  margin: 0 auto 20px;
+  background: #0f172a;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+}
+
+.camera-screen video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.camera-card button {
+  margin: 7px;
+}
+
+.stop-button {
+  background: #64748b;
+}
+
+.stop-button:hover {
+  background: #475569;
+}
+
+.checkout-button {
+  background: #16a34a;
+}
+
+.checkout-button:hover {
+  background: #15803d;
+}
+
+.attendance-message {
+  margin-top: 20px;
+  padding: 12px;
+  background: #eff6ff;
+  color: #1e40af;
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+/* Error Messages */
+
+.error-message {
+  color: #dc2626;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    padding: 16px 5%;
+  }
+
+  .dashboard-header h1 {
+    font-size: 17px;
+  }
+
+  .dashboard-header button {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .dashboard-content {
+    margin-top: 20px;
+    padding: 0 12px;
+  }
+
+  .camera-screen {
+    height: 240px;
+  }
+
+  .employee-card,
+  .camera-card {
+    padding: 18px;
+  }
+
+  .attendance-table th,
+  .attendance-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .camera-card button {
+    margin: 5px 3px;
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+}
